@@ -40,7 +40,7 @@ const _jetbrainsMono = JetBrains_Mono({
 export const metadata: Metadata = {
   metadataBase: new URL(siteUrl),
   title: {
-    default: "AVNTAE | Curated creative partnerships",
+    default: "AVNTAE",
     template: "%s | AVNTAE",
   },
   description: siteDescription,
@@ -53,12 +53,12 @@ export const metadata: Metadata = {
     type: "website",
     url: "/",
     siteName: "AVNTAE",
-    title: "AVNTAE | Curated creative partnerships",
+    title: "AVNTAE",
     description: siteDescription,
   },
   twitter: {
     card: "summary_large_image",
-    title: "AVNTAE | Curated creative partnerships",
+    title: "AVNTAE",
     description: siteDescription,
   },
   robots: {
