@@ -4,12 +4,12 @@ import { motion, useInView } from "framer-motion"
 import { useRef } from "react"
 
 const lifestyleImages = [
-  { src: "/energy-drink-lifestyle-gym-workout.jpg", aspect: "portrait" },
-  { src: "/content-creator-streaming-setup-neon.jpg", aspect: "landscape" },
-  { src: "/skateboarder-urban-street-sunset.jpg", aspect: "square" },
-  { src: "/student-studying-library-late-night.jpg", aspect: "landscape" },
-  { src: "/entrepreneur-startup-office-meeting.jpg", aspect: "portrait" },
-  { src: "/athlete-fitness-morning-routine.jpg", aspect: "square" },
+  { title: "Editorial", aspect: "portrait", accent: "from-[#8A00C4] via-[#9932CC] to-[#c084fc]" },
+  { title: "Studio", aspect: "landscape", accent: "from-[#1F2937] via-[#6b7280] to-[#d1d5db]" },
+  { title: "Runway", aspect: "square", accent: "from-[#f5f3ff] via-[#ede9fe] to-[#8A00C4]/20" },
+  { title: "Portrait", aspect: "landscape", accent: "from-[#8A00C4]/20 via-white to-[#1F2937]/10" },
+  { title: "Boardroom", aspect: "portrait", accent: "from-[#111827] via-[#4b5563] to-[#8A00C4]/30" },
+  { title: "Motion", aspect: "square", accent: "from-[#fff7ed] via-[#fde68a] to-[#8A00C4]/30" },
 ]
 
 const socialPosts = [
@@ -128,13 +128,13 @@ export function LifestyleSection() {
               <div
                 className={`${img.aspect === "portrait" ? "aspect-[3/4]" : img.aspect === "landscape" ? "aspect-[16/9]" : "aspect-square"} relative group`}
               >
-                <motion.img
-                  src={img.src}
-                  alt={`AVNTAE collaboration ${index + 1}`}
-                  className="w-full h-full object-cover grayscale group-hover:grayscale-0 transition-all duration-700"
-                  whileHover={{ scale: 1.1 }}
+                <motion.div
+                  className={`w-full h-full bg-gradient-to-br ${img.accent} flex items-end p-4`}
+                  whileHover={{ scale: 1.05 }}
                   transition={{ duration: 0.6 }}
-                />
+                >
+                  <span className="text-xs font-mono uppercase tracking-[0.3em] text-white/80">{img.title}</span>
+                </motion.div>
                 <motion.div
                   className="absolute inset-0 bg-white/0 group-hover:bg-white/95 rounded-xl pointer-events-none transition-colors duration-300"
                   initial={{ opacity: 0 }}

@@ -23,12 +23,6 @@ AVNTAE is a marketing site built with the Next.js App Router. It includes an ani
 - Responsive layout for desktop and mobile
 - Clean component structure for quick branding updates
 
-## Homepage Preview
-
-![AVNTAE Full Website Preview](public/readme-homepage.png)
-
-**Full website screenshot** showing the complete landing page from hero section to footer. This is a live capture of the current local build running on port 3001.
-
 ## Tech Stack
 
 - Next.js 16

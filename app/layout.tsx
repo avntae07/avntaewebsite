@@ -9,6 +9,8 @@ import "./globals.css"
 const siteUrl = process.env.NEXT_PUBLIC_SITE_URL ?? "https://avntae.com"
 const siteDescription =
   "AVNTAE is an exclusive ecosystem connecting visionary fashion talent with global houses, luxury brands, and ambitious creative teams."
+const appIcon =
+  "data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64' fill='none'%3E%3Cpath d='M32 10l6.6 13.4 14.8 2.2-10.7 10.4 2.5 14.7L32 43.8 19.8 50.7l2.5-14.7L11.6 25.6l14.8-2.2L32 10z' fill='%238A00C4'/%3E%3C/svg%3E"
 const webSiteSchema = {
   "@context": "https://schema.org",
   "@type": "WebSite",
@@ -23,7 +25,6 @@ const organizationSchema = {
   name: "AVNTAE",
   url: siteUrl,
   description: siteDescription,
-  logo: `${siteUrl}/star.svg`,
 }
 
 const _inter = Inter({
@@ -54,20 +55,11 @@ export const metadata: Metadata = {
     siteName: "AVNTAE",
     title: "AVNTAE | Curated creative partnerships",
     description: siteDescription,
-    images: [
-      {
-        url: "/readme-homepage.png",
-        width: 1200,
-        height: 630,
-        alt: "AVNTAE homepage preview",
-      },
-    ],
   },
   twitter: {
     card: "summary_large_image",
     title: "AVNTAE | Curated creative partnerships",
     description: siteDescription,
-    images: ["/readme-homepage.png"],
   },
   robots: {
     index: true,
@@ -82,8 +74,8 @@ export const metadata: Metadata = {
     },
   },
   icons: {
-    icon: "/star.svg",
-    apple: "/star.svg",
+    icon: appIcon,
+    apple: appIcon,
   },
 }
 
