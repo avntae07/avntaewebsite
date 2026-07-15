@@ -1,6 +1,6 @@
-# NIVI Energy Drink
+# AVNTAE
 
-A bold, modern landing page for an energy drink brand. The site uses a deep charcoal base, vibrant pink accents, smooth motion, and a premium product-first layout designed to feel polished on GitHub and in the browser.
+AVNTAE is a bold, modern landing page for a curated creative partnerships brand. The site uses a refined white and violet palette, smooth motion, and a premium editorial layout designed to feel polished on GitHub and in the browser.
 
 [![Next.js](https://img.shields.io/badge/Next.js-16.0.10-black?logo=nextdotjs)](https://nextjs.org/)
 [![React](https://img.shields.io/badge/React-19.2.0-61dafb?logo=react&logoColor=white)](https://react.dev/)
@@ -11,21 +11,21 @@ A bold, modern landing page for an energy drink brand. The site uses a deep char
 
 ## Overview
 
-NIVI Energy Drink is a marketing site built with the Next.js App Router. It includes an animated hero, product carousel, feature cards, community/feed sections, and a social call-to-action footer. The layout is already opinionated and production-shaped, so the main things you will usually change are the brand name, colors, images, and copy.
+AVNTAE is a marketing site built with the Next.js App Router. It includes an animated hero, a step-by-step carousel, feature cards, a curated portfolio section, and a contact-focused footer. The layout is already opinionated and production-shaped, so the main things you will usually change are the brand name, colors, images, and copy.
 
 ## Features
 
-- Animated hero section with a floating hero product shot
-- Product carousel for flavor or variant storytelling
+- Animated hero section with bold brand messaging
+- Step-based carousel for storytelling and process flow
 - Bento-style feature grid with motion and hover states
-- Community and Instagram-style visual feed sections
+- Curated portfolio and contact-focused sections
 - Smooth scrolling and subtle interaction effects
 - Responsive layout for desktop and mobile
 - Clean component structure for quick branding updates
 
 ## Homepage Preview
 
-![NIVI Energy Drink Full Website Preview](public/readme-homepage.png)
+![AVNTAE Full Website Preview](public/readme-homepage.png)
 
 **Full website screenshot** showing the complete landing page from hero section to footer. This is a live capture of the current local build running on port 3001.
 
@@ -110,10 +110,10 @@ If you want to rebrand the site, start here:
 
 ## Content Notes
 
-- The site is currently branded as NIVI Energy Drink.
+- The site is currently branded as AVNTAE.
 - Local development was verified on port `3001`.
-- The gallery assets in `public/` are already wired into the feed sections.
-- You can replace the product image set without changing the component structure.
+- The gallery assets in `public/` are already wired into the visual sections.
+- You can replace the image set without changing the component structure.
 
 ## Suggested Improvements
 
