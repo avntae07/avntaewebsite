@@ -47,11 +47,11 @@ export const metadata: Metadata = {
   keywords: ["AVNTAE", "fashion", "creative partnerships", "luxury", "talent"],
   generator: "v0.app",
   alternates: {
-    canonical: "/",
+    canonical: siteUrl,
   },
   openGraph: {
     type: "website",
-    url: "/",
+    url: siteUrl,
     siteName: "AVNTAE",
     title: "AVNTAE",
     description: siteDescription,
